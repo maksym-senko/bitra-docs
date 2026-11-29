@@ -40,6 +40,25 @@
 </details>
 
 <details>
+<summary><b> Скриншоты</b></summary>
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/maksym-senko/bitra-docs/blob/main/assets/src/ParanoidAndroid/TopazStable4/Screenshot_20230924-144405_Paranoid_Launcher.png" height="200">
+  <img src="https://github.com/maksym-senko/bitra-docs/blob/main/assets/src/ParanoidAndroid/TopazStable4/Screenshot_20230924-144415_Paranoid_Launcher.png" height="200">
+  <img src="https://github.com/maksym-senko/bitra-docs/blob/main/assets/src/ParanoidAndroid/TopazStable4/Screenshot_20230924-144418_Paranoid_Launcher.png" height="200">
+</p>
+
+<p align="center">
+  <img src="https://github.com/maksym-senko/bitra-docs/blob/main/assets/src/ParanoidAndroid/TopazStable4/Screenshot_20230924-144424_%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD.png" height="200">
+  <img src="https://github.com/maksym-senko/bitra-docs/blob/main/assets/src/ParanoidAndroid/TopazStable4/Screenshot_20230924-144431_%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD.png" height="200">
+  <img src="https://github.com/maksym-senko/bitra-docs/blob/main/assets/src/ParanoidAndroid/TopazStable4/Screenshot_20230924-144500_%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD_%EF%BF%BD_%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD.png" height="200">
+</p>
+
+</details>
+
+<details>
 <summary><b> Скачать</b></summary>
 
 <br>
