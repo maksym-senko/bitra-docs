@@ -65,6 +65,6 @@
 
 * [Off-site](https://paranoidandroid.co/bitra)
 * [Huggingface](https://huggingface.co/datasets/spitfirert/bitra-archive/resolve/main/ROMs/Android-13/ParanoidAndroid/Topaz-4_19.09.2023/aospa-topaz-4-bitra-20230919.zip)
-* [Internet Archive]()
+* [Internet Archive](https://archive.org/download/bitra-archive/ROMs/Android-13/ParanoidAndroid/Topaz-4_19.09.2023/aospa-topaz-4-bitra-20230919.zip)
 
 </details>
