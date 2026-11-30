@@ -54,5 +54,6 @@
 * [SourceForge](https://sourceforge.net/projects/rui-lite-os/files/RUI4-android-13/RUI4_LITE_OS_F05.zip/download)
 * [Huggingface](https://huggingface.co/datasets/spitfirert/bitra-archive/resolve/main/ROMs/Android-13/RUI4_LiteOS/F05_12.05.2023/RUI4_LITE_OS_F05.zip)
 * [Mediafire](https://www.mediafire.com/file/2kd17oqt2zye01l/RUI4_LITE_OS_F05.rar/file?action=check)
+* [Internet Archive](https://archive.org/download/bitra-archive/ROMs/Android-13/RUI4_LiteOS/F05_12.05.2023/RUI4_LITE_OS_F05.zip)
 
 </details>
