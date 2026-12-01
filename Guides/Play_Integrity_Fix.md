@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://github.com/maksym-senko/bitra-docs/blob/main/assets/src/Guides/PlayIntegrityFix/PlayIntegrity-Baner.png" width="100%" alt="Play Integrity Banner">
+</p>
+
 # Прохождение Play Integrity и настройка бесконтактной оплаты
 
 ​Руководство по настройке Android-устройства для прохождения проверок целостности Google (Play Integrity API), получения сертификации Play Защиты и корректной работы бесконтактных платежей (Google Wallet) на Magisk, Kitsune Mask, KernelSU (KSU, KSUN, SukiSU и форки) и APatch.
