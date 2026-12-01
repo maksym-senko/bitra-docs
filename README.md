@@ -478,6 +478,7 @@
 <summary><code> 📖 Инструкции </code></summary>
 
 
+* [Не работает Google Pay / Банки](https://github.com/maksym-senko/bitra-docs/blob/main/Guides%2FPlay_Integrity_Fix.md)
 * [Настройка Sandboxed Google Play в VoltageOS](https://github.com/maksym-senko/bitra-docs/blob/main/Guides%2FSandboxed.md)
 
 </details>
