@@ -38,8 +38,8 @@
 2. Отключите DenyList в настройках менеджера.
 3. Настройте списки исключений (DenyList целевой список приложений) и проверьте отмеченные пакеты для Google Play, Google Wallet, банковских/платёжных приложений и детекторов:
 ​
-- Google Play Маркет (com.android.vending)
-- Google Кошелёк (com.google.android.apps.walletnfcrel)
+- Google Play Маркет (`com.android.vending`)
+- Google Кошелёк (`com.google.android.apps.walletnfcrel`)
 - Сервисы Google Play (com.google.android.gms)
 4. Перезагрузите устройство.
 
@@ -48,9 +48,9 @@
 
 1. В приложении KernelSU (KSU, KSUN, SukiSU и форки) или APatch откройте вкладку SuperUser (или Суперпользователь / Управление доступом).
 2. Убедитесь, что root-права не выданы приложениям Google, банковским/платёжным клиентам и детекторам, укажите профиль «Настроить» и включите «Размонтировать модули» (Unmount modules) для нужных приложений (в списке такие записи будут иметь отметку Custom), включая пакеты Google:
-- Google Play Маркет (com.android.vending)
-- Google Кошелёк (com.google.android.apps.walletnfcrel)
-- Сервисы Google Play (com.google.android.gms)
+- Google Play Маркет (`com.android.vending`)
+- Google Кошелёк (`com.google.android.apps.walletnfcrel`)
+- Сервисы Google Play (`com.google.android.gms`)
 ​
 3. В APatch дополнительно проверьте настройки APD, списков исключений и модулей ядра/SuperKey при необходимости.
 4. Перезагрузите устройство.
