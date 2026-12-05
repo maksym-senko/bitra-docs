@@ -18,6 +18,20 @@
 <br>
 
 <details>
+<summary><code> Android 17</code></summary>
+
+<br>
+
+<details>
+<summary> Project Infinity X</summary>
+
+* [v4.3](https://github.com/maksym-senko/bitra-docs/blob/main/ROMs%2FAndroid-17%2FProjectInfinityX%2Fv4.3.md)
+
+</details>
+
+</details>
+
+<details>
 <summary><code> Android 16</code></summary>
 
 <br>
