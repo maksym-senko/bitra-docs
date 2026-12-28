@@ -60,5 +60,6 @@
 <br>
 
 * [Off-site](https://paranoidandroid.co/bitra)
+* [Huggingface](https://huggingface.co/datasets/spitfirert/bitra-archive/resolve/main/ROMs/Android-14/ParanoidAndroid/UviteBeta1_21.04.2024/aospa-uvite-beta-bitra-20240421.zip)
 
 </details>
